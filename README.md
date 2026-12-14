@@ -4,7 +4,7 @@
 - **Name:** Mohamed Sobhy
 - **Assignment:** Build Your Student Profile Page
 - **Topic:** HTML Fundamentals & Standard Tags
-- **Level:** Beginner
+
 
 ## Project Description
 This project is a simple Student Profile Page created using HTML only.
